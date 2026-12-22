@@ -11,8 +11,8 @@ except ImportError:
 
 GAMES = [
     ("Scrap Mechanic", "387990"),
-    ("Stardew Valley", "413150"),
-    ("Counter-Strike 2", "730"),
+    ("Sons of The Forest", "1326470"),
+    ("Derail Valley", "588030"),
 ]
 
 TURQUOISE = "#00d4c8"
