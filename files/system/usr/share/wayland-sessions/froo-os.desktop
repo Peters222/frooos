@@ -1,0 +1,5 @@
+[Desktop Entry]
+Name=Froo OS
+Comment=Sesja konsolowa Froo OS z Froo Launcher
+Exec=gamescope -e -W 1920 -H 1080 -f -- /opt/froo-launcher/start-launcher.sh
+Type=Application
